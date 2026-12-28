@@ -1,14 +1,15 @@
 import { useState } from 'react'
-import { Buttons } from './Constant/index.js'
-// import Button from './Components/ReuseButtons/Buttons.jsx'
+import { Buttons, NavigationBar, HeroSection } from './Constant/index.js'
 
 function App() {
 
   return (
     <>
-    {/* change of Landing Page */}
-      <Buttons />
-     
+      <div className='p-2'>
+        <NavigationBar />
+        {/* <HeroSection /> */}
+      </div>
+
     </>
   )
 }
